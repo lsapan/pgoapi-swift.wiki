@@ -91,5 +91,5 @@ The response proto corresponds to parser in Pogoprotos.Networking.Responses.
 *** Additional methods
 |Method|Requests|PGoApiIntent|
 |||Login
-|SimulateAppStart|getPlayer(), getHatchedEggs(), getInventory(), checkAwardedBadges(), downloadSettings(), downloadRemoteConfigVersion()|SimulateAppStart|
-|HeartBeat|getHatchedEggs(), getInventory(), checkAwardedBadges(), downloadSettings()|HeartBeat|
+|simulateAppStart|getPlayer(), getHatchedEggs(), getInventory(), checkAwardedBadges(), downloadSettings(), downloadRemoteConfigVersion()|SimulateAppStart|
+|heartBeat|getHatchedEggs(), getInventory(), checkAwardedBadges(), downloadSettings()|HeartBeat|
