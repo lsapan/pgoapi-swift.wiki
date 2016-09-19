@@ -10,7 +10,7 @@ This wiki documents all the methods available in the api.
 |PGoLocation|Struct|Contains all location variables, can be modified via setLocation|
 |PGoApiIntent|Enum|All possible api intents, see implemented API requests for list|
 |PGoApiException|Enum|Contains all session exceptions (e.g. banned accounts, invalid sessions)|
-|PGoApiResponse|Struct|Contains responses as generated messages and PGoResponseObject (if useResponseObjects is set to true in setSettings)|
+|PGoApiResponse|Struct|Contains responses as generated messages and PGoResponseObject (if useResponseObjects is set to true in setApiSettings)|
 |PGoResponseObject|Struct|Object that contains all parsed messages, used in PGoApiResponse|
 |PGoApiRequest|Class|Class that stores session, location and api requests|
 |PGoApiDelegate|Protocol|All delegates must have didReceiveApiError, didReceiveApiResponse, didReceiveApiException|
