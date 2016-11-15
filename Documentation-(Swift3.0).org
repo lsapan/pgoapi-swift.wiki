@@ -5,7 +5,7 @@ This wiki documents all the methods available in the api.
 ** Public classes/protocols/structs/enums
 |Name|Type|Purpose|
 |PGoAuth|Protocol|Defines protocol for login methods|
-|PGoEncrypt|Class|Signature encryption|
+|pcrypt|Class|Signature encryption|
 |PGoSession|Struct|Contains all session related variables/constants|
 |PGoLocation|Struct|Contains all location variables, can be modified via setLocation|
 |PGoApiIntent|Enum|All possible api intents, see implemented API requests for list|
@@ -15,6 +15,7 @@ This wiki documents all the methods available in the api.
 |PGoApiRequest|Class|Class that stores session, location and api requests|
 |PGoApiDelegate|Protocol|All delegates must have didReceiveApiError, didReceiveApiResponse, didReceiveApiException|
 |PGoLocationUtils|Class|Contains location tools to assist in building scrappers/bots|
+|niahash|Class|Niahash.c ported to swift|
 
 ** PGoApiRequest Settings
 |Method|Variables|Notes
@@ -34,7 +35,7 @@ The response proto corresponds to parser in Pogoprotos.Networking.Responses.
 
 |Method|Variables|Response proto|
 |updatePlayer||.PlayerUpdateResponse|
-|getPlayer|country: String?, language: String?|.GetPlayerResponse|
+|getPlayer|country: String?, language: String?, timeZone: String?|.GetPlayerResponse|
 |getInventory|lastTimestampMs: Int64?, itemBeenSeen: Int32?|.GetInventoryResponse|
 |downloadSettings||.DownloadSettingsResponse|
 |downloadItemTemplates||.DownloadItemTemplatesResponse|
@@ -88,6 +89,7 @@ The response proto corresponds to parser in Pogoprotos.Networking.Responses.
 |setBuddyPokemon|pokemonId: UInt64|.SetBuddyPokemonMessage
 |checkChallenge|debug: Bool?|.CheckChallengeResponse
 |verifyChallenge|token: String|.VerifyChallengeResponse
+|registerBackgroundDevice|deviceId: String, deviceType: String|.RegisterBackgroundDeviceResponse
 
 *** Additional methods
 |Method|Requests|PGoApiIntent|
